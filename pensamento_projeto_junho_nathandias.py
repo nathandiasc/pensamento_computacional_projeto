@@ -1,156 +1,256 @@
-'''
-Um bloco de Comentarios
-Para explicar o que o código faz, ou para deixar anotações para o programador.
->>projeto barbearia:
+"""
+Um Bloco de Comentários.
+Para explicar o que o código faz ou deixar anotações para o programador.
 
->PO (Como dono do negocio: Quero um sistema de agendamento de horários para cortar o cabelo, fazer a barba e
-sombrancelha de meus clientes, diferenciando cada um dos pedidos e armazenando seus dados.)
+>> Projeto Barbearia
 
->QA (Como cliente: Quero um sistema de agendamento de horários, para que eu possa agendar meus horários
-disponíveis de forma rápida e fácil)
- 
- >Tech (Como programador: Quero um sistema de agendamento de horários para minha barbearia, para que eu possa
- desenvolver um software eficiente e funcional para o negócio.)
- 
- >Dev (Como programador: Quero um sistema de agendamento de horários para minha barbearia, para que eu possa
- implementar as funcionalidades necessárias para atender as necessidades do negócio e dos clientes.)
+> PO (Product Owner)
+Como dono da barbearia: Quero um sistema de vendas para minha barbearia,
+para que eu possa controlar os serviços e produtos vendidos.
 
- >UX (Como designer de experiência do usuário: Quero um sistema de agendamento de horários para minha barbearia,
- para que eu possa criar uma interface intuitiva e agradável para os usuários, garantindo uma experiência de
- agendamento satisfatório.)
+> QA
+Como cliente: Quero um sistema de vendas para minha barbearia,
+para que eu possa adquirir serviços e produtos de forma rápida e fácil.
 
- >IA (Como analista de dados: Quero um sistema de agendamento de horários para minha barbearia, para que eu possa
- coletar e analisar os dados armazenados, ajudando a identificar um padrão de cada cliente e otimizar as estratégias de marketing.)
+> Tech
+Como programador: Quero desenvolver um sistema de vendas para minha barbearia,
+para que o software seja eficiente e funcional.
 
- Ciclo de vida do projeto:
-1. Planejamento: Definir os requisitos do sistema, identificar as necessidades do negócio e dos clientes, 
-e criar um plano de desenvolvimento.
-2. Análise: Analisar os requisitos e criar um modelo de dados e um design de sistema.
-3. Desenvolvimento: Escrever o código para implementar as funcionalidades do sistema.
-4. Testes: Testar o sistema para garantir que ele funcione corretamente e atenda aos requisitos.
-5. Implantação: Implantar o sistema em um ambiente de produção e garantir que ele esteja funcionando 
-corretamente.
-6. Manutenção: Realizar manutenção contínua para corrigir bugs, adicionar novas funcionalidades e garantir 
-que o sistema continue atendendo às necessidades do negócio e dos clientes.
+> Dev
+Como desenvolvedor: Quero implementar todas as funcionalidades necessárias
+para atender as necessidades da barbearia e dos clientes.
 
->>Criar um aplicativo, sistema em CLI - Command Line Interface, ou seja, um sistema que funcione no terminal, sem interface gráfica.
->>Complementar e implementar o app / sistema em GUI - Graphical User Interface, ou seja, um sistema com interface gráfica, 
-para que os usuários possam interagir de forma mais intuitiva e agradável.
+> UX
+Como designer: Quero criar uma interface simples e intuitiva,
+facilitando o uso do sistema.
 
-'''
-
-# Inicializando as variáveis para o Serviço 1 (vazio)
-p1_nome = "corte de cabelo"
-p1_preco = "45.00"
-p1_descricao = "Corte de cabelo, para mudar seu visual e te deixar bem consigo mesmo"
-p1_nomebarbeiro = "Nathan"
-p1_produto = "Tesouras, Maquininhas, Lâminas, Pentes"
-
-# Inicializando as  variáveis para o Serviço 2 (vazio)
-p2_nome = "progressiva"
-p2_preco = "130.00"
-p2_descricao = "É um procedimento químico que altera a estrutura capilar para deixar os fios mais lisos, soltos e sem frizz."
-p2_nomebarbeiro = "Clara"
-p2_produto = "Shampo antirresíduo, Ativo alisante, Secador, Chapinha, Máscara de tratamento pós-química"
-
-# Inicializando as variáveis para o Serviço 3 (vazio)
-p3_nome = "Pintura"
-p3_preco = "100.00"
-p3_descricao = "Envolve um processo completo de pigmentação capilar."
-p3_nomebarbeiro = "Lúcia"
-p3_produto = "Tintas permanentes e Tonalizantes, Água Oxigenada, Pó Descolorante, Cumbuca e Pincel, Escovinha de Disfarce"
-
-# Inicializando as variáveis para o Serviço 4 (vazio)
-p4_nome = "Barba"
-p4_preco = "30.00"
-p4_descricao = "Barba, para mudar seu visual e te deixar bem consigo mesmo"
-p4_nomebarbeiro = "Pedro"
-p4_produto = "Tesouras, Maquininhas, Lâminas, Pentes"
-
-# Inicializando as variáveis para o Serviço 5 (vazio)
-p5_nome = "sobrancelha"
-p5_preco = "15.00"
-p5_descricao = "Sobrancelha, para mudar seu visual e te deixar bem consigo mesmo"
-p5_nomebarbeiro = "Bianca"
-p5_produto = "Lâminas, Mini pentes, Maquininha"
-
-# Isso é um comentário de linha única.
+> IA
+Como analista de dados: Quero coletar informações sobre vendas,
+serviços e produtos para gerar relatórios e melhorar as estratégias da empresa.
 
 
-elif opcao == '3':
-        print('Realizando venda...')
+Ciclo de vida do projeto
+
+1. Planejamento
+Definir os requisitos do sistema e as necessidades da barbearia.
+
+2. Análise
+Analisar os requisitos e criar o modelo do sistema.
+
+3. Desenvolvimento
+Implementar todas as funcionalidades.
+
+4. Testes
+Garantir que o sistema funcione corretamente.
+
+5. Implantação
+Disponibilizar o sistema para uso.
+
+6. Manutenção
+Corrigir erros e adicionar melhorias.
+
+
+>> Criar um aplicativo em CLI (Command Line Interface).
+
+>> Futuramente criar uma GUI (Graphical User Interface).
+"""
+
+# ==========================
+# Cadastro inicial dos produtos
+# ==========================
+
+# Produto 1
+p1_nome = "Pomada Modeladora"
+p1_estoque = 50
+p1_preco = 29.90
+p1_validade = "10/12/2027"
+p1_descricao = "Pomada para modelar cabelos com efeito fosco."
+
+# Produto 2
+p2_nome = "Óleo para Barba"
+p2_estoque = 30
+p2_preco = 39.90
+p2_validade = "15/11/2027"
+p2_descricao = "Óleo hidratante para barba."
+
+# Produto 3
+p3_nome = "Shampoo Masculino"
+p3_estoque = 40
+p3_preco = 24.90
+p3_validade = "20/10/2027"
+p3_descricao = "Shampoo masculino para limpeza profunda."
+
+# ==========================
+# Sistema
+# ==========================
+
+while True:
+
+    print("-" * 50)
+    print("Bem-vindo ao Sistema de Vendas - Barbearia!\n")
+
+    print("1 - Cadastrar produto")
+    print("2 - Listar produtos")
+    print("3 - Realizar venda")
+    print("0 - Sair")
+
+    print("\n----------------------------------------\n")
+
+    opcao = input("Digite a opção desejada: ")
+
+    # ==========================
+    # Cadastro
+    # ==========================
+
+    if opcao == "1":
+
+        print("\nCadastrando produto...\n")
+
+        if p1_nome == "":
+            p1_nome = input("Digite o nome do produto: ")
+            p1_estoque = int(input("Digite o estoque: "))
+            p1_preco = float(input("Digite o preço: "))
+            p1_validade = input("Digite a validade: ")
+            p1_descricao = input("Digite a descrição: ")
+
+            print(f'\n🎉 Produto "{p1_nome}" cadastrado na vaga 1!')
+
+        elif p2_nome == "":
+            p2_nome = input("Digite o nome do produto: ")
+            p2_estoque = int(input("Digite o estoque: "))
+            p2_preco = float(input("Digite o preço: "))
+            p2_validade = input("Digite a validade: ")
+            p2_descricao = input("Digite a descrição: ")
+
+            print(f'\n🎉 Produto "{p2_nome}" cadastrado na vaga 2!')
+
+        elif p3_nome == "":
+            p3_nome = input("Digite o nome do produto: ")
+            p3_estoque = int(input("Digite o estoque: "))
+            p3_preco = float(input("Digite o preço: "))
+            p3_validade = input("Digite a validade: ")
+            p3_descricao = input("Digite a descrição: ")
+
+            print(f'\n🎉 Produto "{p3_nome}" cadastrado na vaga 3!')
+
+        else:
+            print("❌ Sistema cheio! Limite de 3 produtos atingido.")
+
+    # ==========================
+    # Listagem
+    # ==========================
+
+    elif opcao == "2":
+
+        print("\nListando produtos...\n")
 
         if p1_nome == "" and p2_nome == "" and p3_nome == "":
-            print(f'Não há produtos cadastrados para realizar vendas.')
+            print("Nenhum produto cadastrado.")
+
         else:
-            nome_venda = input('Digite o nome do produto que deseja vender: ')
-            
-            # Testamos o nome digitado contra o Produto 1
+
+            if p1_nome != "":
+                print(f"Nome: {p1_nome}")
+                print(f"Preço: R$ {p1_preco:.2f}")
+                print(f"Estoque: {p1_estoque}")
+                print(f"Validade: {p1_validade}")
+                print(f"Descrição: {p1_descricao}")
+                print("✂️" * 30)
+
+            if p2_nome != "":
+                print(f"Nome: {p2_nome}")
+                print(f"Preço: R$ {p2_preco:.2f}")
+                print(f"Estoque: {p2_estoque}")
+                print(f"Validade: {p2_validade}")
+                print(f"Descrição: {p2_descricao}")
+                print("✂️" * 30)
+
+            if p3_nome != "":
+                print(f"Nome: {p3_nome}")
+                print(f"Preço: R$ {p3_preco:.2f}")
+                print(f"Estoque: {p3_estoque}")
+                print(f"Validade: {p3_validade}")
+                print(f"Descrição: {p3_descricao}")
+                print("✂️" * 30)
+
+    # ==========================
+    # Venda
+    # ==========================
+
+    elif opcao == "3":
+
+        print("\nRealizando venda...\n")
+
+        if p1_nome == "" and p2_nome == "" and p3_nome == "":
+            print("Não há produtos cadastrados.")
+
+        else:
+
+            nome_venda = input("Digite o nome do produto: ")
+
             if nome_venda.lower() == p1_nome.lower() and p1_nome != "":
-                qtd_venda = int(input(f"Quantas unidades de '{p1_nome}' deseja vender? "))
-                if qtd_venda <= p1_estoque:
-                    p1_estoque -= qtd_venda
-                    total = qtd_venda * p1_preco
-                    print(f'\n✅ Venda realizada! Total: R$ {total:.2f}')
-                    print(f'Estoque atual de {p1_nome}: {p1_estoque} unidades.')
+
+                qtd = int(input("Quantidade: "))
+
+                if qtd <= p1_estoque:
+
+                    p1_estoque -= qtd
+
+                    total = qtd * p1_preco
+
+                    print(f"\n✅ Venda realizada!")
+                    print(f"Total: R$ {total:.2f}")
+                    print(f"Estoque atual: {p1_estoque}")
+
                 else:
-                    print(f'❌ Estoque insuficiente! Temos apenas {p1_estoque}.')
-            
-            # Testamos contra o Produto 2
+                    print("❌ Estoque insuficiente!")
+
             elif nome_venda.lower() == p2_nome.lower() and p2_nome != "":
-                qtd_venda = int(input(f"Quantas unidades de '{p2_nome}' deseja vender? "))
-                if qtd_venda <= p2_estoque:
-                    p2_estoque -= qtd_venda
-                    total = qtd_venda * p2_preco
-                    print(f'\n✅ Venda realizada! Total: R$ {total:.2f}')
-                    print(f'Estoque atual de {p2_nome}: {p2_estoque} unidades.')
+
+                qtd = int(input("Quantidade: "))
+
+                if qtd <= p2_estoque:
+
+                    p2_estoque -= qtd
+
+                    total = qtd * p2_preco
+
+                    print(f"\n✅ Venda realizada!")
+                    print(f"Total: R$ {total:.2f}")
+                    print(f"Estoque atual: {p2_estoque}")
+
                 else:
-                    print(f'❌ Estoque insuficiente! Temos apenas {p2_estoque}.')
-                    
-            # Testamos contra o Produto 3
+                    print("❌ Estoque insuficiente!")
+
             elif nome_venda.lower() == p3_nome.lower() and p3_nome != "":
-                qtd_venda = int(input(f"Quantas unidades de '{p3_nome}' deseja vender? "))
-                if qtd_venda <= p3_estoque:
-                    p3_estoque -= qtd_venda
-                    total = qtd_venda * p3_preco
-                    print(f'\n✅ Venda realizada! Total: R$ {total:.2f}')
-                    print(f'Estoque atual de {p3_nome}: {p3_estoque} unidades.')
+
+                qtd = int(input("Quantidade: "))
+
+                if qtd <= p3_estoque:
+
+                    p3_estoque -= qtd
+
+                    total = qtd * p3_preco
+
+                    print(f"\n✅ Venda realizada!")
+                    print(f"Total: R$ {total:.2f}")
+                    print(f"Estoque atual: {p3_estoque}")
+
                 else:
-                    print(f'❌ Estoque insuficiente! Temos apenas {p3_estoque}.')
-            
+                    print("❌ Estoque insuficiente!")
+
             else:
-                print('🔥 Erro: Produto não encontrado!')
+                print("❌ Produto não encontrado!")
 
-    elif opcao == '0':
-        print('Saindo...')
+    # ==========================
+    # Sair
+    # ==========================
+
+    elif opcao == "0":
+
+        print("Encerrando o sistema...")
         break
+
     else:
-        print('Opção inválida!')
 
-
-
-
-
-print('\n----------------------------------\n')
-print('Bem-vindo ao projeto de desenvolvimento de um sistema de agendamentos de horários para uma barbearia!\n')
-print('1 - Selecionar sua necessidade')
-print('2 - Escolher seu melhor horário')
-print('3 - Realizar agendamento')
-print('0 - sair')
-print('\n--------------------------------------------------\n')
-
-opcao = input('Digite a opção desejada:')
-
-~print('\n----------------------------------\n')
-if opcao == '1':
-    print('Opção 1 - Selecionar sua necessidade')
-elif opcao == '2':
-    print('Opção 2 - Escolher seu melhor horário')
-elif opcao == '3':
-    print('Opção 3 - Realizar agendamento')
-elif opcao == '0':
-    print ('Opção 0 - sair')
-    # break
-
-else:
-    print('Opção inválida')
+        print("❌ Opção inválida!")
